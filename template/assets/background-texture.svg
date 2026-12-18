@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="背景に使うグラデーションとドット柄の見本">
+  <title>背景テクスチャ見本（グラデーション＋ドット柄）</title>
+  <defs>
+    <linearGradient id="wash" x1="0%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#f2ecfb"/>
+      <stop offset="50%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#fdf1e3"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="rgba(134,115,201,0.18)"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="300" fill="url(#wash)"/>
+  <rect width="400" height="300" fill="url(#dots)"/>
+</svg>

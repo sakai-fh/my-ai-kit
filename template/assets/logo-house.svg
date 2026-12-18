@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200" role="img" aria-label="手描き風の家のロゴ">
+  <title>手描き風の家のロゴ</title>
+  <!-- ぬり絵のようにわざと少しずれた色面 -->
+  <path d="M26,98 C46,72 82,42 110,21 C136,42 172,72 194,98 L194,102 L26,102 Z"
+        fill="#efe9fa" transform="rotate(-3 110 60) translate(4,-3)"/>
+  <rect x="34" y="92" width="152" height="80" rx="12"
+        fill="#fff3e3" transform="rotate(1.5 110 130) translate(-3,4)"/>
+
+  <!-- 屋根（一本描きのゆらいだ線） -->
+  <path d="M16,99 C31,90 47,80 61,69 C80,54 96,38 110,22 C124,38 141,54 160,70 C175,83 191,91 204,100"
+        fill="none" stroke="#3a3350" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 煙突と煙 -->
+  <rect x="148" y="35" width="16" height="25" rx="2"
+        fill="#e2935f" stroke="#3a3350" stroke-width="3" transform="rotate(-4 156 47)"/>
+  <path d="M157,31 C152,25 163,20 158,14 C153,8 164,5 160,0"
+        fill="none" stroke="#8a81a0" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 壁 -->
+  <path d="M35,97 C33,97 32,99 32,101 L33,167 C33,170 35,171 38,171 L181,171 C184,171 186,170 186,167 L185,101 C185,99 184,97 182,97"
+        fill="none" stroke="#3a3350" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 窓1 -->
+  <g transform="rotate(-4 67 124)">
+    <rect x="52" y="109" width="30" height="30" rx="6" fill="#ffffff" stroke="#3a3350" stroke-width="4"/>
+    <path d="M67,111 L67,137 M54,124 L80,124" stroke="#3a3350" stroke-width="3"/>
+  </g>
+  <!-- 窓2 -->
+  <g transform="rotate(3 154 121)">
+    <rect x="140" y="107" width="28" height="28" rx="6" fill="#ffffff" stroke="#3a3350" stroke-width="4"/>
+    <path d="M154,109 L154,133 M142,121 L166,121" stroke="#3a3350" stroke-width="3"/>
+  </g>
+
+  <!-- ドア -->
+  <path d="M96,171 L96,142 C96,126 108,122 110,122 C112,122 124,126 124,142 L124,171"
+        fill="#ffffff" stroke="#3a3350" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="117" cy="150" r="2.6" fill="#3a3350"/>
+
+  <!-- 地面のでこぼこ線 -->
+  <path d="M6,177 C38,171 70,181 102,175 C132,169 164,179 214,173"
+        fill="none" stroke="#cdc3e2" stroke-width="4" stroke-linecap="round"/>
+</svg>
